@@ -1,0 +1,8 @@
+.build/
+.pixelate-image.zip
+.terraform/
+.terraform.lock.hcl
+.venv/
+__pycache__/
+*.pyc
+

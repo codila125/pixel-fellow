@@ -1,0 +1,38 @@
+[project]
+name = "pixel-fellow"
+version = "0.1.0"
+description = "Serverless AWS image pixelation pipeline using S3, Lambda, and Pillow."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "boto3>=1.40.0",
+  "Pillow>=11.3.0",
+]
+
+[dependency-groups]
+dev = [
+  "ruff>=0.11.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+exclude = [
+  ".build",
+  ".terraform",
+  ".venv",
+]
+
+[tool.ruff.lint]
+select = [
+  "E",
+  "F",
+  "I",
+  "UP",
+  "B",
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+
